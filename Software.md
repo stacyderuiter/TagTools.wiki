@@ -33,3 +33,8 @@ We will use GitHub for version control on the tag tools software. There are plen
 * [Blog about RStudio and github integration](https://www.r-bloggers.com/rstudio-and-github/)
 * [An introduction to Git and how to use it with RStudio](http://r-bio.github.io/intro-git-rstudio/)
 * [Learn Git Branching](http://learngitbranching.js.org/) has a nice interactive tutorial that explains how git branches work.  This is more than you need to know to get started with git (especially if you are working in RStudio), but it helps clarify what git is actually doing and is very helpful when you get into tricky situations or want to roll back to old versions, etc.
+
+## Creating packages in R
+Our tagtools will be bundled together in an R "package". This requires a lot of specific documentation and formatting so that it meets the standards of CRAN, the organization that manages and distributes R packages to users. There is a great online reference that can help guide you through the process of creating (and adding to) an R package:
+
+* http://r-pkgs.had.co.nz/
