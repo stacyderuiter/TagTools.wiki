@@ -19,4 +19,4 @@ expenditure"](http://onlinelibrary.wiley.com/doi/10.1111/j.2041-210X.2010.00057.
 
 # Project-specific documentation
 * [Proposal](https://www.dropbox.com/s/6g1zdcidqjg060q/TagToolTechnicalProposalVol1.pdf?dl=0)
-* [Project website (under development - nothing is there yet)](http://www.animaltags.org)
+* [Project website](http://www.animaltags.org)  (under development - nothing is there yet)
