@@ -1,4 +1,4 @@
-# Scientific Literature (about tags themselves, or applications)
+# Relevant Scientific Literature 
 * [Johnson & Tyack 2003, "A digital acoustic recording tag for measuring the response of wild animals to sound"](http://www.thecre.com/sefReports/wp-content/uploads/2012/12/Johnson-M.P.-Tyack-P.L.-2003.-A-digital.pdf) A description of the first DTAG.
 * [Shepard et al 2009, "Pushed for time or saving on fuel: fine-scale energy budgets shed light on currencies in a diving bird"](http://rspb.royalsocietypublishing.org/content/royprsb/276/1670/3149.full.pdf) Accelerometer-based metrics for studying energetics.
 * [Gleiss et al. 2011, "Making overall dynamic body acceleration work: on the theory of acceleration as a proxy for energy
