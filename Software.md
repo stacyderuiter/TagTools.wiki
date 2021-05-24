@@ -30,6 +30,7 @@ Some tutorials for getting started in R via RStudio:
 ## Using GitHub with RStudio
 We will use GitHub for version control on the tag tools software. There are plenty of resources online about using Git. You *can* use it via the command line, but for starters I suggest you access it via RStudio. Here are some tips and resources for getting started:
 
+* [#1 Resource: Happy git with R](https://happygitwithr.com/)
 * [Blog about RStudio and github integration](https://www.r-bloggers.com/rstudio-and-github/)
 * [An introduction to Git and how to use it with RStudio](http://r-bio.github.io/intro-git-rstudio/)
 * [Learn Git Branching](http://learngitbranching.js.org/) has a nice interactive tutorial that explains how git branches work.  This is more than you need to know to get started with git (especially if you are working in RStudio), but it helps clarify what git is actually doing and is very helpful when you get into tricky situations or want to roll back to old versions, etc.
