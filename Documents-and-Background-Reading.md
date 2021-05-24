@@ -1,4 +1,5 @@
 # Relevant Scientific Literature 
+* [Broad overview of bio-logging](https://link.springer.com/article/10.1007/s12601-021-00015-1) -- note that the data our tools deal with is mainly from acclerometers, magnetometers, depth sensors, although the paper talks about many others
 * [Johnson & Tyack 2003, "A digital acoustic recording tag for measuring the response of wild animals to sound"](http://www.thecre.com/sefReports/wp-content/uploads/2012/12/Johnson-M.P.-Tyack-P.L.-2003.-A-digital.pdf) A description of the first DTAG (the tag type for which these tools were originally designed).
 * [Gleiss et al. 2011, "Making overall dynamic body acceleration work: on the theory of acceleration as a proxy for energy
 expenditure"](http://onlinelibrary.wiley.com/doi/10.1111/j.2041-210X.2010.00057.x/epdf) More about acceleration-based metrics.
