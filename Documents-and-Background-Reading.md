@@ -18,5 +18,6 @@ expenditure"](http://onlinelibrary.wiley.com/doi/10.1111/j.2041-210X.2010.00057.
 * There are probably more - to be continued! 
 
 # Project-specific documentation
-* [Proposal](https://www.dropbox.com/s/6g1zdcidqjg060q/TagToolTechnicalProposalVol1.pdf?dl=0)
-* [Project website](http://www.animaltags.org)  (under development - nothing is there yet)
+* [Current 2021 Proposal](https://www.dropbox.com/s/0e9z80du6725jqh/ONRTagTools_Proposal_V4.docx?dl=0)
+* [Original 2017 Proposal](https://www.dropbox.com/s/6g1zdcidqjg060q/TagToolTechnicalProposalVol1.pdf?dl=0)
+* [Project website](http://www.animaltags.org)  (needs WORK!)
