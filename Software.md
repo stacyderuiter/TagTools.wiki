@@ -21,6 +21,8 @@ R is free statistical computing software. We will use it via the RStudio IDE.
 ## Getting R and RStudio
 First, install R from [https://cran.r-project.org/](https://cran.r-project.org/). Then, install RStudio from [https://www.rstudio.com/products/rstudio/download2/](https://www.rstudio.com/products/rstudio/download2/) -- the Desktop, open-source version.
 
+There are some [more detailed installation instructions](https://rsconnect.calvin.edu:3939/content/93/) available, too.
+
 ## Using R and RStudio
 Some tutorials for getting started in R via RStudio:
 
