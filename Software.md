@@ -26,8 +26,13 @@ There are some [more detailed installation instructions](https://rsconnect.calvi
 ## Using R and RStudio
 Some tutorials for getting started in R via RStudio:
 
+
+* Tutorial: [R basics](https://rsconnect.calvin.edu:3939/content/141/) from Calvin STAT courses
+* Tutorial: [R programming](https://rstudio.cloud/learn/primers/1.2) from RStudio Education
+* [Video: using RStudio](https://www.rstudio.com/resources/webinars/programming-part-1-writing-code-in-rstudio/)
+* Our tools are stored in the form of an R package. This [video introduces writing packages in R](https://www.rstudio.com/resources/webinars/programming-part-3-package-writing-in-rstudio/).
 * Many resources are linked at [https://www.rstudio.com/online-learning/](https://www.rstudio.com/online-learning/) -- R programming, R markdown, and Shiny may be useful to us in this project.
-* You can always look online for more!
+
 
 ## Using GitHub with RStudio
 We will use GitHub for version control on the tag tools software. There are plenty of resources online about using Git. You *can* use it via the command line, but for starters I suggest you access it via RStudio. Here are some tips and resources for getting started:
